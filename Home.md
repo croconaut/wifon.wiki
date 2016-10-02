@@ -1,3 +1,3 @@
 Welcome to the wifon wiki!
 
-All the documentation regarding our P2P technology as well as the manual for the WiFON app will be here (someday :)).
+The manual for the WiFON app will be here (someday :)). For the description of the p2p framework, [look here](https://github.com/croconaut/cpt/wiki).
